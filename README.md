@@ -160,6 +160,7 @@ Reading about interviews does not make you better at them. Reps do.
 - [Dataford mock interviews](https://dataford.io/) - timed simulations graded by AI, with detailed per-question notes.
 - [Pramp](https://www.pramp.com/) - free peer-to-peer mock interviews.
 - [LeetCode](https://leetcode.com/) - company-tagged practice sets.
+- [Mentaro Interview Questions](https://github.com/mrZedov/mentaro-interview-questions) - 416 free questions with answers across 39 topics, including SQL, Python, PostgreSQL, system design, and backend engineering (self-submitted).
 
 ## Books
 
